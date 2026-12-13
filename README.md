@@ -2,7 +2,7 @@
 <h3 align="center">Software Development Engineer · Java Backend · Full-Stack Web</h3>
 
 <p align="center">
-  <a href="https://saitharun1903.github.io"><img src="https://img.shields.io/badge/Portfolio-Break%20the%20ice-7cf0b4?style=for-the-badge&labelColor=04110d" alt="Portfolio"/></a>
+  <a href="https://saitharunreddy.me"><img src="https://img.shields.io/badge/Portfolio-Break%20the%20ice-7cf0b4?style=for-the-badge&labelColor=04110d" alt="Portfolio"/></a>
   <a href="mailto:koppulasaitharunreddy7@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-dff3ec?style=for-the-badge&logo=gmail&logoColor=04110d&labelColor=7cf0b4" alt="Email"/></a>
   <a href="https://writecode.in"><img src="https://img.shields.io/badge/Live-writecode.in-7cf0b4?style=for-the-badge&labelColor=04110d" alt="writecode.in"/></a>
 </p>
@@ -25,7 +25,7 @@
 
 ### 🛠️ Tech stack
 <p>
-  <img src="https://skillicons.dev/icons?i=java,spring,mysql,mongodb,js,html,css,threejs,git,github,vscode,idea&perline=12" alt="Tech stack"/>
+  <img src="https://skillicons.dev/icons?i=java,spring,mysql,mongodb,html,css,git,github&perline=12" alt="Tech stack"/>
 </p>
 
 **Also:** JSP / Servlets · REST APIs · Data Structures & Algorithms · Machine Learning basics · Salesforce development
