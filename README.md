@@ -29,7 +29,7 @@ A live browser IDE where students write, run and debug code in **16 languages**,
 - **Performance:** cut Docker CPU usage from **58% to 7%** with caching
 - **Delivery:** CI/CD with GitHub Actions and automatic rollback on failed deployments
 
-### [Elevate](https://github.com/saitharun1903/BrowserExtention) · AI Job Match & Interview Prep
+### [Elevate](http://prepzyai.onrender.com) · AI Job Match & Interview Prep
 `Browser Extension` `REST APIs` `Database` `AI`
 
 A Chrome/Edge extension and dashboard that saves a job posting in one click and shows how well your resume matches it.
