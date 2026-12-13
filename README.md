@@ -1,140 +1,99 @@
-<div align="center">
+<a href="https://saitharunreddy.me"><img src="./banner.svg" width="100%" alt="Sai Tharun Reddy Koppula — Software Development Engineer"/></a>
 
-<a href="https://saitharunreddy.me">
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=500&size=30&duration=3200&pause=900&color=7CF0B4&center=true&vCenter=true&width=760&lines=Hi%2C+I'm+Sai+Tharun+Reddy+Koppula+%F0%9F%91%8B;Backend+Developer+%C2%B7+Java+%26+Spring+Boot;I+built+writecode.in+%E2%80%94+code+in+16+languages;Final-year+CSE+%C2%B7+CGPA+9.30" alt="Typing intro" />
-</a>
-
-<p>
-  <a href="https://saitharunreddy.me"><img src="https://img.shields.io/badge/Portfolio-saitharunreddy.me-7cf0b4?style=for-the-badge&logo=googlechrome&logoColor=04110d&labelColor=dff3ec" alt="Portfolio"/></a>
-  <a href="https://www.saitharunreddy.me/resume"><img src="https://img.shields.io/badge/Resume-View-dff3ec?style=for-the-badge&logo=readdotcv&logoColor=04110d&labelColor=7cf0b4" alt="Resume"/></a>
-  <a href="https://www.linkedin.com/in/koppulasaitharunreddy/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://leetcode.com/u/koppulasaitharunreddy/"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
-  <a href="mailto:koppulasaitharunreddy7@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-04110d?style=for-the-badge&logo=gmail&logoColor=7cf0b4" alt="Email"/></a>
+<p align="center">
+  <a href="https://saitharunreddy.me"><img src="https://img.shields.io/badge/Portfolio-7cf0b4?style=flat-square&logo=googlechrome&logoColor=04110d" alt="Portfolio"/></a>
+  <a href="https://www.saitharunreddy.me/resume"><img src="https://img.shields.io/badge/Resume-0a2a22?style=flat-square&logo=googledocs&logoColor=7cf0b4" alt="Resume"/></a>
+  <a href="https://www.linkedin.com/in/koppulasaitharunreddy/"><img src="https://img.shields.io/badge/LinkedIn-0a2a22?style=flat-square&logo=linkedin&logoColor=7cf0b4" alt="LinkedIn"/></a>
+  <a href="https://leetcode.com/u/koppulasaitharunreddy/"><img src="https://img.shields.io/badge/LeetCode-0a2a22?style=flat-square&logo=leetcode&logoColor=7cf0b4" alt="LeetCode"/></a>
+  <a href="mailto:koppulasaitharunreddy7@gmail.com"><img src="https://img.shields.io/badge/Email-0a2a22?style=flat-square&logo=gmail&logoColor=7cf0b4" alt="Email"/></a>
 </p>
 
-<a href="https://saitharunreddy.me">
-  <img src="https://saitharunreddy.me/opengraph-image" width="760" alt="saitharunreddy.me — portfolio preview" />
-</a>
+### Hi, I'm Sai 👋
+
+I'm a final-year CSE student at Malla Reddy University (**CGPA 9.30**) who likes building software that real people use.
+I work mostly in **Java and Spring Boot**, and I'm looking for **entry-level Software Engineer / backend roles**.
+
+My main project is **[writecode.in](https://writecode.in)**, a live online IDE. Building it taught me queues, sandboxing, WebSockets and how to keep a server alive when someone submits a fork bomb.
+
 <br/>
-<sub>👆 Click to open my portfolio, <b>saitharunreddy.me</b>: projects, certifications and resume in one place.</sub>
 
-</div>
+### Featured work
 
----
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### 👨‍💻 About me
+<a href="https://writecode.in"><img src="https://www.saitharunreddy.me/_next/image?url=%2Fimages%2Fwritecode.webp&w=1080&q=75" width="100%" alt="WriteCode"/></a>
 
-I'm a final-year **Computer Science** student at Malla Reddy University, Hyderabad (**CGPA 9.30**), and an aspiring **backend developer** who likes building software that real people use.
+**[WriteCode](https://writecode.in)** · live online IDE
 
-My main project, **[writecode.in](https://writecode.in)**, is a live online IDE where students write, run and debug code in **16 languages** right in the browser. Building it taught me most of what I know about backend work: job queues, sandboxing untrusted code, streaming over WebSockets, and keeping a server alive when someone submits a fork bomb.
+Write, run and debug code in **16 languages** in the browser, with coding interviews and auto-graded tests.
 
-- 🎯 Looking for **entry-level Software Engineer / Java Backend** roles
-- ☕ Most at home in **Java, Spring Boot, SQL and REST APIs**, also exploring **AI/ML and Cloud**
-- 💼 Completed the **Deloitte Technology Job Simulation** (2025)
-- 🧩 I enjoy debugging more than writing code. It feels like solving a puzzle.
+- Redis job queue → isolated **Docker** sandbox → live output over **WebSockets**
+- No network, read-only FS, CPU/memory/process limits
+- Docker CPU **58% → 7%** with caching · CI/CD with auto-rollback
 
----
+`React` `Redis` `PostgreSQL` `Docker`
 
-### 🚀 Featured projects
+</td>
+<td width="50%" valign="top">
 
-#### 🖥️ [WriteCode – Online Coding Platform](https://writecode.in) &nbsp;·&nbsp; `React` `Redis` `PostgreSQL` `Docker` `WebSockets`
+<a href="https://github.com/saitharun1903/BrowserExtention"><img src="https://www.saitharunreddy.me/_next/image?url=%2Fimages%2Felevate.webp&w=1080&q=75" width="100%" alt="Elevate"/></a>
 
-<a href="https://writecode.in"><img src="https://www.saitharunreddy.me/_next/image?url=%2Fimages%2Fwritecode.webp&w=1200&q=75" width="100%" alt="WriteCode screenshot"/></a>
+**[Elevate](https://github.com/saitharun1903/BrowserExtention)** · AI job match & interview prep
 
-A live browser IDE for 16 languages (Java, Python, C++ and more), with coding interviews and auto-graded online tests.
+Save a job posting in one click and see how well your resume matches each requirement.
 
-```mermaid
-flowchart LR
-    A[Browser IDE] -->|submit code| B[REST API]
-    B -->|enqueue job| C[(Redis queue)]
-    C --> D[Worker]
-    D -->|run in sandbox| E[Isolated Docker container]
-    E -->|stdout / stderr| D
-    D -->|live output via WebSockets| A
-```
+- Every skill marked **covered, missing or unclear**, quoted from the real posting
+- Learning roadmap, practice interviews with feedback, application tracker
+- Fallback analysis when AI is down · per-user data isolation
 
-- **Safe by design:** untrusted code runs with no network access, a read-only file system, and time, memory and process limits, so infinite loops and fork bombs can't touch the server
-- **Fast:** caching repeated checks cut Docker CPU usage from **58% → 7%**
-- **Shipped properly:** CI/CD with GitHub Actions and automatic rollback on failed deployments
+`Browser Extension` `REST APIs` `AI`
 
-#### 🧠 [Elevate – AI Job Match & Interview Prep](https://github.com/saitharun1903/BrowserExtention) &nbsp;·&nbsp; `Browser Extension` `REST APIs` `Database` `AI`
+</td>
+</tr>
+</table>
 
-<a href="https://github.com/saitharun1903/BrowserExtention"><img src="https://www.saitharunreddy.me/_next/image?url=%2Fimages%2Felevate.webp&w=1200&q=75" width="100%" alt="Elevate screenshot"/></a>
+<sub>Also built: <b>Mentivox</b> (mock-interview platform · React, Node.js, MongoDB) and <b>Gym Nexus</b> (Java, Swing, JDBC, MySQL). More at <a href="https://saitharunreddy.me">saitharunreddy.me</a>.</sub>
 
-A Chrome/Edge extension and web dashboard that saves a job posting in one click and shows how well your resume matches each requirement.
+<br/>
 
-- AI extracts required and preferred skills, then marks each one **covered, missing or unclear** against your resume
-- Generates a learning roadmap, practice interview questions with feedback, and resume suggestions
-- Built-in application tracker with status, notes and reminders
-- **Honest and private:** every skill is quoted from the real posting, a fallback analysis works when the AI is down, and user data is isolated at the database level
-
-#### More on my portfolio
-
-| Project | What it is | Stack |
-|---|---|---|
-| **Mentivox** | Placement preparation platform with mock interviews | React · Node.js · MongoDB · JWT |
-| **Gym Nexus** | Gym management desktop app | Java · Swing · JDBC · MySQL |
-
-<sub>👉 See every project with screenshots at <a href="https://saitharunreddy.me">saitharunreddy.me</a></sub>
-
----
-
-### 🛠️ Tech stack
+### Tech I use
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,python,spring,postgres,mysql,mongodb,redis,docker,react,nodejs,aws,githubactions,postman,git,vscode&perline=15" alt="Tech stack"/>
+  <img src="https://skillicons.dev/icons?i=java,spring,python,postgres,mysql,mongodb,redis,docker,react,githubactions,aws,git&theme=dark" alt="Java, Spring, Python, PostgreSQL, MySQL, MongoDB, Redis, Docker, React, GitHub Actions, AWS, Git"/>
 </p>
 
-| Area | Skills |
-|---|---|
-| **Languages** | Java, Python, SQL |
-| **Core Java** | OOP, Collections, Exception Handling, Generics, Multithreading |
-| **Backend & Web** | Spring Boot, REST APIs, JDBC, WebSockets |
-| **Databases** | MySQL, PostgreSQL, MongoDB, Redis |
-| **DevOps & Cloud** | Docker, GitHub Actions (CI/CD), AWS fundamentals |
-| **Tools** | Git, Postman, VS Code |
-| **CS Fundamentals** | Data Structures & Algorithms, DBMS |
+<br/>
 
----
+### Highlights
 
-### 🏆 Achievements & certifications
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**Achievements**
-- 🥉 **Third Place** – College-Level Hackathon 2025
-- 🥇 **Winner** – Technovanza Technical Quiz 2024
-- 🇮🇳 **Participant** – Smart India Hackathon 2024
+**🏆 Achievements**
+- 3rd place · College Hackathon 2025
+- Winner · Technovanza Tech Quiz 2024
+- Participant · Smart India Hackathon 2024
+- Deloitte Technology Job Simulation 2025
 
-**Certifications** (11 in total, all on [my portfolio](https://saitharunreddy.me))
-- 📜 NPTEL – Software Project Management (**83%, Top 2%**)
-- ☁️ AWS Academy – Cloud Foundations & Cloud Security Foundations
-- 📜 Data Structures and Algorithms using Java – *Infosys Springboard*
-- 📜 Database Management Systems – *Scaler Topics*
-- 🤖 ML Ops Fundamentals – *Scaler*
+</td>
+<td width="50%" valign="top">
 
----
+**📜 Certifications**
+- NPTEL Software Project Mgmt · **Top 2%**
+- AWS Academy Cloud Foundations
+- DSA using Java · Infosys Springboard
+- DBMS · Scaler Topics
 
-### 📈 GitHub activity
+</td>
+</tr>
+</table>
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=saitharun1903&show_icons=true&hide_border=true&include_all_commits=true&bg_color=04110d&title_color=7cf0b4&icon_color=7cf0b4&text_color=dff3ec" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saitharun1903&layout=compact&hide_border=true&bg_color=04110d&title_color=7cf0b4&text_color=dff3ec" alt="Top languages"/>
-  <br/>
-  <img src="https://streak-stats.demolab.com?user=saitharun1903&hide_border=true&background=04110d&ring=7cf0b4&fire=7cf0b4&currStreakLabel=7cf0b4&sideLabels=dff3ec&dates=8fb5a8&currStreakNum=dff3ec&sideNums=dff3ec" alt="GitHub streak"/>
-</div>
+<br/>
 
----
-
-<div align="center">
-
-### 🤝 Let's talk
-
-**Open to Software Engineer / Java Backend roles and internships.**<br/>
-Ask me about Java, Spring Boot, DSA or how writecode.in runs code safely.
-
-<a href="https://saitharunreddy.me"><img src="https://img.shields.io/badge/Visit%20my%20portfolio-saitharunreddy.me-7cf0b4?style=for-the-badge&labelColor=04110d" alt="Visit portfolio"/></a>
-
-📫 [koppulasaitharunreddy7@gmail.com](mailto:koppulasaitharunreddy7@gmail.com) &nbsp;·&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/koppulasaitharunreddy/) &nbsp;·&nbsp; 🧮 [LeetCode](https://leetcode.com/u/koppulasaitharunreddy/)
-
-<img src="https://komarev.com/ghpvc/?username=saitharun1903&color=7cf0b4&style=flat-square&label=Profile+views" alt="Profile views"/>
-
-</div>
+<p align="center">
+  <b>Open to Software Engineer / Java Backend roles and internships.</b><br/>
+  <a href="mailto:koppulasaitharunreddy7@gmail.com">koppulasaitharunreddy7@gmail.com</a> · <a href="https://saitharunreddy.me">saitharunreddy.me</a>
+</p>
