@@ -21,7 +21,7 @@
 |---|---|---|
 | **[writecode.in](https://writecode.in)** | Live online compiler, debugger and code visualizer with AI help, built for students | Web · Full-stack |
 | **[Elevate](https://github.com/saitharun1903/BrowserExtention)** | AI job-match and interview-prep browser extension | JavaScript · Chrome Extension · AI |
-| **[Break the Ice portfolio](https://saitharun1903.github.io)** | Interactive WebGL portfolio: punch through refracting ice, Voronoi shatter | three.js · GLSL · WebGL |
+| **[portfolio](https://saitharunreddy.me)** |   portfolio  |
 
 ### 🛠️ Tech stack
 <p>
