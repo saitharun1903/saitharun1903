@@ -45,7 +45,7 @@ A Chrome/Edge extension and dashboard that saves a job posting in one click and 
 ## 🛠️ Tech stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,python,spring,postgres,mysql,mongodb,redis,docker,react,nodejs,aws,githubactions,postman,git,vscode&perline=15" alt="Tech stack"/>
+  <img src="https://skillicons.dev/icons?i=java,python,spring,postgres,mysql,mongodb,redis,docker,githubactions,postman,git&perline=15" alt="Tech stack"/>
 </p>
 
 | Area | Skills |
@@ -54,7 +54,7 @@ A Chrome/Edge extension and dashboard that saves a job posting in one click and 
 | **Core Java** | OOP, Collections, Exception Handling, Generics, Multithreading |
 | **Backend & Web** | Spring Boot, REST APIs, JDBC, WebSockets |
 | **Databases** | MySQL, PostgreSQL, MongoDB, Redis |
-| **DevOps & Cloud** | Docker, GitHub Actions (CI/CD), AWS fundamentals |
+| **DevOps & Cloud** | Docker, GitHub Actions (CI/CD) |
 | **Tools** | Git, Postman, VS Code |
 | **CS Fundamentals** | Data Structures & Algorithms, DBMS |
 
